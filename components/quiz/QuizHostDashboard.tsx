@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Users, Music, Music2, Bell, BellOff, RotateCcw, Flag, Timer, Pause, Play, Lightbulb, LightbulbOff, Calculator, BookOpen, Trophy, Landmark, FlaskConical, Mountain, Puzzle } from "lucide-react";
+import { Users, Music, Music2, Bell, BellOff, RotateCcw, Flag, Timer, Pause, Play, Lightbulb, LightbulbOff, Calculator, BookOpen, Trophy, Landmark, FlaskConical, Mountain, Puzzle, Cpu } from "lucide-react";
 import { getOrCreateHostGameId, createNewHostGameId } from "@/lib/id";
 import { listQuizTopics } from "@/lib/quizLoader";
 import { useQuizHost, NEXT_QUESTION_LOADING_MS } from "@/hooks/useQuizHost";
@@ -27,6 +27,7 @@ const TOPIC_ICONS: Record<string, React.ElementType> = {
   science: FlaskConical,
   kurdish: Mountain,
   riddles: Puzzle,
+  technology: Cpu,
 };
 
 export function QuizHostDashboard({

@@ -9,6 +9,7 @@ import historyQuestions from "@/data/questions/history.json";
 import scienceQuestions from "@/data/questions/science.json";
 import kurdishKnowledgeQuestions from "@/data/questions/kurdish-knowledge.json";
 import folkloreQuestions from "@/data/questions/Folklor.json";
+import technologyQuestions from "@/data/questions/technology.json";
 
 const DEFAULT_TIME_LIMIT = 15;
 
@@ -81,6 +82,7 @@ const TOPIC_REGISTRY: QuizTopic[] = [
   topic("science", "زانست", scienceQuestions as RawQuizQuestion[]),
   topic("kurdish", "زانیاری کوردی", kurdishKnowledgeQuestions as RawQuizQuestion[]),
   topic("riddles", "مەتەڵ", folkloreQuestions as RawQuizQuestion[]),
+  topic("technology", "تەکنەلۆژیا", technologyQuestions as RawQuizQuestion[]),
 ];
 
 export interface QuizTopicSummary {
